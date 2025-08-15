@@ -1,0 +1,469 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d11" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d10" for="node" attr.name="total_interactions/post" attr.type="float" />
+  <key id="d9" for="node" attr.name="views/post" attr.type="float" />
+  <key id="d8" for="node" attr.name="shares/post" attr.type="float" />
+  <key id="d7" for="node" attr.name="comments/post" attr.type="float" />
+  <key id="d6" for="node" attr.name="likes/post" attr.type="float" />
+  <key id="d5" for="node" attr.name="total_interactions" attr.type="int" />
+  <key id="d4" for="node" attr.name="views" attr.type="int" />
+  <key id="d3" for="node" attr.name="shares" attr.type="int" />
+  <key id="d2" for="node" attr.name="comments" attr.type="int" />
+  <key id="d1" for="node" attr.name="likes" attr.type="int" />
+  <key id="d0" for="node" attr.name="posts" attr.type="int" />
+  <graph edgedefault="directed">
+    <node id="parque.ary.barroso">
+      <data key="d0">1</data>
+      <data key="d1">20</data>
+      <data key="d2">0</data>
+      <data key="d3">27</data>
+      <data key="d4">248</data>
+      <data key="d5">47</data>
+      <data key="d6">20.0</data>
+      <data key="d7">0.0</data>
+      <data key="d8">27.0</data>
+      <data key="d9">248.0</data>
+      <data key="d10">47.0</data>
+    </node>
+    <node id="parque" />
+    <node id="thas" />
+    <node id="arthur" />
+    <node id="hospital" />
+    <node id="secretaria" />
+    <node id="arthur.lucena.vp" />
+    <node id="phylipecomphy">
+      <data key="d0">4</data>
+      <data key="d1">882</data>
+      <data key="d2">18</data>
+      <data key="d3">92</data>
+      <data key="d4">10117</data>
+      <data key="d5">992</data>
+      <data key="d6">220.5</data>
+      <data key="d7">4.5</data>
+      <data key="d8">23.0</data>
+      <data key="d9">2529.25</data>
+      <data key="d10">248.0</data>
+    </node>
+    <node id="anna" />
+    <node id="mateus" />
+    <node id="sara.guimel">
+      <data key="d0">2</data>
+      <data key="d1">32</data>
+      <data key="d2">2</data>
+      <data key="d3">0</data>
+      <data key="d4">472</data>
+      <data key="d5">34</data>
+      <data key="d6">16.0</data>
+      <data key="d7">1.0</data>
+      <data key="d8">0.0</data>
+      <data key="d9">236.0</data>
+      <data key="d10">17.0</data>
+    </node>
+    <node id="medvetsara_guimel" />
+    <node id="geneticamente.modificada">
+      <data key="d0">1</data>
+      <data key="d1">133</data>
+      <data key="d2">0</data>
+      <data key="d3">0</data>
+      <data key="d4">1274</data>
+      <data key="d5">133</data>
+      <data key="d6">133.0</data>
+      <data key="d7">0.0</data>
+      <data key="d8">0.0</data>
+      <data key="d9">1274.0</data>
+      <data key="d10">133.0</data>
+    </node>
+    <node id="odir" />
+    <node id="gabkxhx">
+      <data key="d0">2</data>
+      <data key="d1">348</data>
+      <data key="d2">10</data>
+      <data key="d3">0</data>
+      <data key="d4">1922</data>
+      <data key="d5">358</data>
+      <data key="d6">174.0</data>
+      <data key="d7">5.0</data>
+      <data key="d8">0.0</data>
+      <data key="d9">961.0</data>
+      <data key="d10">179.0</data>
+    </node>
+    <node id="tasha" />
+    <node id="wilker.mudo">
+      <data key="d0">1</data>
+      <data key="d1">23</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">205</data>
+      <data key="d5">26</data>
+      <data key="d6">23.0</data>
+      <data key="d7">2.0</data>
+      <data key="d8">1.0</data>
+      <data key="d9">205.0</data>
+      <data key="d10">26.0</data>
+    </node>
+    <node id="margarethdalcolmo" />
+    <node id="fabriciafernanda12">
+      <data key="d0">1</data>
+      <data key="d1">37</data>
+      <data key="d2">1</data>
+      <data key="d3">0</data>
+      <data key="d4">448</data>
+      <data key="d5">38</data>
+      <data key="d6">37.0</data>
+      <data key="d7">1.0</data>
+      <data key="d8">0.0</data>
+      <data key="d9">448.0</data>
+      <data key="d10">38.0</data>
+    </node>
+    <node id="netflix" />
+    <node id="joaofredericolivi0">
+      <data key="d0">1</data>
+      <data key="d1">1</data>
+      <data key="d2">0</data>
+      <data key="d3">0</data>
+      <data key="d4">98</data>
+      <data key="d5">1</data>
+      <data key="d6">1.0</data>
+      <data key="d7">0.0</data>
+      <data key="d8">0.0</data>
+      <data key="d9">98.0</data>
+      <data key="d10">1.0</data>
+    </node>
+    <node id="thaisvizanattaasmaisbelasreinado" />
+    <node id="saudegovrj.oficial">
+      <data key="d0">1</data>
+      <data key="d1">24</data>
+      <data key="d2">0</data>
+      <data key="d3">0</data>
+      <data key="d4">515</data>
+      <data key="d5">24</data>
+      <data key="d6">24.0</data>
+      <data key="d7">0.0</data>
+      <data key="d8">0.0</data>
+      <data key="d9">515.0</data>
+      <data key="d10">24.0</data>
+    </node>
+    <node id="govrj" />
+    <node id="emilyfloren_">
+      <data key="d0">1</data>
+      <data key="d1">45</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">577</data>
+      <data key="d5">53</data>
+      <data key="d6">45.0</data>
+      <data key="d7">6.0</data>
+      <data key="d8">2.0</data>
+      <data key="d9">577.0</data>
+      <data key="d10">53.0</data>
+    </node>
+    <node id="porpuradiversaonat" />
+    <node id="sejanfermagemaoficial">
+      <data key="d0">2</data>
+      <data key="d1">18</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">754</data>
+      <data key="d5">26</data>
+      <data key="d6">9.0</data>
+      <data key="d7">2.0</data>
+      <data key="d8">2.0</data>
+      <data key="d9">377.0</data>
+      <data key="d10">13.0</data>
+    </node>
+    <node id="sejaenfermagemoficial" />
+    <node id="lilikamonteolimpo1">
+      <data key="d0">1</data>
+      <data key="d1">81</data>
+      <data key="d2">72</data>
+      <data key="d3">18</data>
+      <data key="d4">391</data>
+      <data key="d5">171</data>
+      <data key="d6">81.0</data>
+      <data key="d7">72.0</data>
+      <data key="d8">18.0</data>
+      <data key="d9">391.0</data>
+      <data key="d10">171.0</data>
+    </node>
+    <node id="lilika" />
+    <node id="estherqueamavoces">
+      <data key="d0">2</data>
+      <data key="d1">11</data>
+      <data key="d2">5</data>
+      <data key="d3">0</data>
+      <data key="d4">91</data>
+      <data key="d5">16</data>
+      <data key="d6">5.5</data>
+      <data key="d7">2.5</data>
+      <data key="d8">0.0</data>
+      <data key="d9">45.5</data>
+      <data key="d10">8.0</data>
+    </node>
+    <node id="nicoou" />
+    <node id="emy.sylvie">
+      <data key="d0">1</data>
+      <data key="d1">17</data>
+      <data key="d2">16</data>
+      <data key="d3">6</data>
+      <data key="d4">234</data>
+      <data key="d5">39</data>
+      <data key="d6">17.0</data>
+      <data key="d7">16.0</data>
+      <data key="d8">6.0</data>
+      <data key="d9">234.0</data>
+      <data key="d10">39.0</data>
+    </node>
+    <node id="billy" />
+    <node id="alexandre" />
+    <node id="cmd" />
+    <node id="lehsetara">
+      <data key="d0">1</data>
+      <data key="d1">1119</data>
+      <data key="d2">26</data>
+      <data key="d3">39</data>
+      <data key="d4">7744</data>
+      <data key="d5">1184</data>
+      <data key="d6">1119.0</data>
+      <data key="d7">26.0</data>
+      <data key="d8">39.0</data>
+      <data key="d9">7744.0</data>
+      <data key="d10">1184.0</data>
+    </node>
+    <node id="repertrio" />
+    <node id="thorbern">
+      <data key="d0">1</data>
+      <data key="d1">29</data>
+      <data key="d2">3</data>
+      <data key="d3">18</data>
+      <data key="d4">125</data>
+      <data key="d5">50</data>
+      <data key="d6">29.0</data>
+      <data key="d7">3.0</data>
+      <data key="d8">18.0</data>
+      <data key="d9">125.0</data>
+      <data key="d10">50.0</data>
+    </node>
+    <node id="thor" />
+    <node id="danyellyfereira">
+      <data key="d0">2</data>
+      <data key="d1">24</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">400</data>
+      <data key="d5">28</data>
+      <data key="d6">12.0</data>
+      <data key="d7">1.0</data>
+      <data key="d8">1.0</data>
+      <data key="d9">200.0</data>
+      <data key="d10">14.0</data>
+    </node>
+    <node id="evillyn" />
+    <node id="prefaracaju">
+      <data key="d0">2</data>
+      <data key="d1">60</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">958</data>
+      <data key="d5">68</data>
+      <data key="d6">30.0</data>
+      <data key="d7">3.0</data>
+      <data key="d8">1.0</data>
+      <data key="d9">479.0</data>
+      <data key="d10">34.0</data>
+    </node>
+    <node id="prefeitura" />
+    <node id="sebrae" />
+    <node id="mari.fcbranco">
+      <data key="d0">4</data>
+      <data key="d1">84</data>
+      <data key="d2">36</data>
+      <data key="d3">16</data>
+      <data key="d4">776</data>
+      <data key="d5">136</data>
+      <data key="d6">21.0</data>
+      <data key="d7">9.0</data>
+      <data key="d8">4.0</data>
+      <data key="d9">194.0</data>
+      <data key="d10">34.0</data>
+    </node>
+    <node id="patricia_kelyvet" />
+    <node id="amandadomenicooficial">
+      <data key="d0">2</data>
+      <data key="d1">2724</data>
+      <data key="d2">36</data>
+      <data key="d3">10</data>
+      <data key="d4">44115</data>
+      <data key="d5">2770</data>
+      <data key="d6">1362.0</data>
+      <data key="d7">18.0</data>
+      <data key="d8">5.0</data>
+      <data key="d9">22057.5</data>
+      <data key="d10">1385.0</data>
+    </node>
+    <node id="gsk_brasil" />
+    <node id="estao.reborn">
+      <data key="d0">2</data>
+      <data key="d1">78</data>
+      <data key="d2">4</data>
+      <data key="d3">0</data>
+      <data key="d4">1194</data>
+      <data key="d5">82</data>
+      <data key="d6">39.0</data>
+      <data key="d7">2.0</data>
+      <data key="d8">0.0</data>
+      <data key="d9">597.0</data>
+      <data key="d10">41.0</data>
+    </node>
+    <node id="estaao" />
+    <node id="atualizar.brasil">
+      <data key="d0">2</data>
+      <data key="d1">0</data>
+      <data key="d2">0</data>
+      <data key="d3">0</data>
+      <data key="d4">52</data>
+      <data key="d5">0</data>
+      <data key="d6">0.0</data>
+      <data key="d7">0.0</data>
+      <data key="d8">0.0</data>
+      <data key="d9">26.0</data>
+      <data key="d10">0.0</data>
+    </node>
+    <node id="globonews" />
+    <node id="download_repost_pro" />
+    <node id="lua.dutrasouza">
+      <data key="d0">1</data>
+      <data key="d1">3</data>
+      <data key="d2">0</data>
+      <data key="d3">2</data>
+      <data key="d4">5</data>
+      <data key="d5">5</data>
+      <data key="d6">3.0</data>
+      <data key="d7">0.0</data>
+      <data key="d8">2.0</data>
+      <data key="d9">5.0</data>
+      <data key="d10">5.0</data>
+    </node>
+    <node id="luanneflamengo" />
+    <node id="rubronegradiane90" />
+    <node id="aartcustomstores">
+      <data key="d0">2</data>
+      <data key="d1">6</data>
+      <data key="d2">2</data>
+      <data key="d3">4</data>
+      <data key="d4">120</data>
+      <data key="d5">12</data>
+      <data key="d6">3.0</data>
+      <data key="d7">1.0</data>
+      <data key="d8">2.0</data>
+      <data key="d9">60.0</data>
+      <data key="d10">6.0</data>
+    </node>
+    <node id="lanny" />
+    <edge source="parque.ary.barroso" target="parque">
+      <data key="d11">3.0</data>
+    </edge>
+    <edge source="parque.ary.barroso" target="thas">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="parque.ary.barroso" target="arthur">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="parque.ary.barroso" target="hospital">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="parque.ary.barroso" target="secretaria">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="parque.ary.barroso" target="arthur.lucena.vp">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="phylipecomphy" target="anna">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="phylipecomphy" target="mateus">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="sara.guimel" target="medvetsara_guimel">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="geneticamente.modificada" target="odir">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="gabkxhx" target="tasha">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="wilker.mudo" target="margarethdalcolmo">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="fabriciafernanda12" target="netflix">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="joaofredericolivi0" target="thaisvizanattaasmaisbelasreinado">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="saudegovrj.oficial" target="govrj">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="emilyfloren_" target="porpuradiversaonat">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="sejanfermagemaoficial" target="sejaenfermagemoficial">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="lilikamonteolimpo1" target="lilika">
+      <data key="d11">3.0</data>
+    </edge>
+    <edge source="estherqueamavoces" target="nicoou">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="emy.sylvie" target="billy">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="emy.sylvie" target="alexandre">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="emy.sylvie" target="cmd">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="lehsetara" target="repertrio">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="thorbern" target="thor">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="danyellyfereira" target="evillyn">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="prefaracaju" target="prefeitura">
+      <data key="d11">4.0</data>
+    </edge>
+    <edge source="prefaracaju" target="sebrae">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="mari.fcbranco" target="patricia_kelyvet">
+      <data key="d11">4.0</data>
+    </edge>
+    <edge source="amandadomenicooficial" target="gsk_brasil">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="estao.reborn" target="estaao">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="atualizar.brasil" target="globonews">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="atualizar.brasil" target="download_repost_pro">
+      <data key="d11">2.0</data>
+    </edge>
+    <edge source="lua.dutrasouza" target="luanneflamengo">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="lua.dutrasouza" target="rubronegradiane90">
+      <data key="d11">1.0</data>
+    </edge>
+    <edge source="aartcustomstores" target="lanny">
+      <data key="d11">2.0</data>
+    </edge>
+  </graph>
+</graphml>
